@@ -1,0 +1,22 @@
+h1
+{
+    color:blueviolet;
+}
+
+.hide
+{
+    display: none;
+}
+.hide :active
+{
+    
+}
+
+.show
+{
+display: block;
+width: 500px;
+border: 1px solid black;
+border-radius: 5px;
+background-color: rgb(236, 242, 201);
+}
